@@ -1,1 +1,6 @@
 **.swp
+
+# local secrets
+.env
+state/
+*.log
